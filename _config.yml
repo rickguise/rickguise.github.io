@@ -1,0 +1,58 @@
+# ─────────────────────────────────────────────────────────────
+#  Site settings. Edit these, then rebuild / push.
+# ─────────────────────────────────────────────────────────────
+title: Richard Guise
+tagline: There's no place like 127.0.0.1
+description: >-
+  Senior Network Engineer in Covilhã, Portugal. Notes on networking,
+  security and the things I build, plus a bit of life outdoors.
+author: Richard Guise
+location: Covilhã, Portugal
+lang: en
+
+# Your public address. Change to "https://www.richardguise.me" once that
+# domain points to GitHub Pages (see README).
+url: "https://rickguise.github.io"
+baseurl: ""
+
+# Profiles shown in the header/footer and used by the contact form.
+linkedin: rguise
+twitter: rguise
+github: ""            # e.g. rguise. Leave empty to hide.
+
+# Contact form behaviour:
+#  - Leave contact_email empty  → the form copies the visitor's message and
+#    opens your LinkedIn profile so they can paste it into a message.
+#  - Put an address here         → the form opens the visitor's own email app
+#    with the message already written, addressed to you.
+contact_email: ""
+
+# Blog
+permalink: /blog/:year/:month/:title/
+excerpt_separator: <!--more-->
+timezone: Europe/Lisbon
+
+# These plugins are all supported by GitHub Pages out of the box.
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+feed:
+  path: feed.xml
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+  - scope: { path: "" }
+    values: { layout: default }
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - CV_rguise_2026-en.pdf
+  - family.png
+  - _tools
+  - vendor
+  - .venv

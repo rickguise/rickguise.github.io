@@ -1,0 +1,77 @@
+---
+layout: default
+title: Home
+---
+<section class="hero wrap">
+  <div class="hero-text">
+    <p class="kicker mono"><span class="prompt">$</span> ping 127.0.0.1 <span class="ok">· there's no place like home</span></p>
+    <h1>Hi, I'm Richard. I build networks that <em>just work</em>.</h1>
+    <p class="lede">
+      I'm a Senior Network Engineer in Covilhã, Portugal, with more than 20 years
+      in IT: campus networks, carrier operations, security and teaching. I care
+      about technology and the outdoors, and this is where I share what I build
+      and what I'm learning.
+    </p>
+    <div class="actions">
+      <a class="btn" href="{{ '/projects/' | relative_url }}">See my work</a>
+      <a class="btn btn-ghost" href="{{ '/blog/' | relative_url }}">Read the blog</a>
+    </div>
+  </div>
+  <figure class="hero-photo">
+    <img src="{{ '/assets/img/family.jpg' | relative_url }}" width="658" height="454"
+         alt="Richard taking a selfie with his family on a sunny mountain trail">
+    <figcaption>Off the network, out in the hills with my family.</figcaption>
+  </figure>
+</section>
+
+<section class="wrap band">
+  <h2 class="section-title"><span class="mono">01</span> What I work with</h2>
+  <ul class="chips">
+    {% for s in site.data.resume.specialties %}<li>{{ s }}</li>{% endfor %}
+  </ul>
+  <p class="certs-line">
+    Certified: {% for c in site.data.resume.certifications limit: 5 %}<strong>{{ c.name }}</strong>{% unless forloop.last %} · {% endunless %}{% endfor %}
+    <a href="{{ '/about/#certifications' | relative_url }}">and more</a>
+  </p>
+</section>
+
+<section class="wrap band">
+  <div class="section-head">
+    <h2 class="section-title"><span class="mono">02</span> Selected work</h2>
+    <a class="more" href="{{ '/projects/' | relative_url }}">All projects →</a>
+  </div>
+  <div class="cards">
+    {% for p in site.data.projects %}{% if p.featured %}
+    <article class="card">
+      <p class="card-when mono">{{ p.when }}</p>
+      <h3>{{ p.title }}</h3>
+      <p class="card-org">{{ p.org }}</p>
+      <p>{{ p.summary }}</p>
+    </article>
+    {% endif %}{% endfor %}
+  </div>
+</section>
+
+<section class="wrap band">
+  <div class="section-head">
+    <h2 class="section-title"><span class="mono">03</span> Latest writing</h2>
+    <a class="more" href="{{ '/blog/' | relative_url }}">All posts →</a>
+  </div>
+  {% if site.posts.size > 0 %}
+  <ul class="post-list">
+    {% for post in site.posts limit: 3 %}
+    <li>
+      <time class="mono" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%Y-%m-%d' }}</time>
+      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+    </li>
+    {% endfor %}
+  </ul>
+  {% else %}
+  <p class="muted">First posts coming soon.</p>
+  {% endif %}
+</section>
+
+<section class="wrap cta">
+  <h2>Have a network puzzle, a question, or just want to say olá?</h2>
+  <a class="btn" href="{{ '/contact/' | relative_url }}">Get in touch</a>
+</section>

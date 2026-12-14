@@ -1,0 +1,14 @@
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+vendor/
+.bundle/
+Gemfile.lock
+.venv/
+.claude/
+__pycache__/
+
+# Source files kept locally, not published
+family.png
+CV_rguise_2026-en.pdf

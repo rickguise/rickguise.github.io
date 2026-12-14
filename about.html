@@ -1,0 +1,77 @@
+---
+layout: page
+title: About
+permalink: /about/
+kicker: ~/about
+lede: Network engineer, teacher, dad, and happiest somewhere with a view.
+description: About Richard Guise, Senior Network Engineer in Covilhã, Portugal.
+---
+<div class="about-grid">
+  <div class="prose">
+    <p>
+      I've spent more than two decades in IT, nearly all of it in Covilhã, a small city
+      on the slopes of the mountains in central Portugal. I started out writing software,
+      fell for networking, and have stayed there ever since: the satisfaction of a network
+      that's fast, secure and simply <em>there</em> when people need it never gets old.
+    </p>
+    <p>
+      Most of my career was at the University of Beira Interior, where I grew from building
+      the university's academic information system to running its campus network, wireless,
+      firewalls and voice, and later coordinating IT support across the whole institution.
+      Since 2015 I've also taught at the Cisco Networking Academy, helping students earn their
+      first CCNA. Teaching keeps me honest: you don't really understand OSPF until you've explained
+      it to a room full of people.
+    </p>
+    <p>
+      After that I worked on carrier-scale networks for Altice USA, and today I'm a Senior Network
+      Engineer in Jolera's Professional Services team, designing and deploying enterprise network
+      and security solutions for clients across North America and Europe.
+    </p>
+    <p>
+      Away from the keyboard you'll usually find me outdoors with my family. This site is my
+      home on the web: a place to show what I've built and to write down what I'm learning.
+    </p>
+  </div>
+  <figure class="about-photo">
+    <img src="{{ '/assets/img/family.jpg' | relative_url }}" width="658" height="454"
+         alt="Richard with his family on a mountain trail" loading="lazy">
+    <figcaption>The best team I'm part of.</figcaption>
+  </figure>
+</div>
+
+<section class="band">
+  <h2 class="section-title"><span class="mono">01</span> Experience</h2>
+  <ol class="timeline">
+    {% for job in site.data.resume.experience %}
+    <li>
+      <span class="mono when">{{ job.when }}</span>
+      <div><strong>{{ job.role }}</strong><span class="muted">{{ job.org }}</span></div>
+    </li>
+    {% endfor %}
+  </ol>
+</section>
+
+<div class="two-col">
+  <section class="band" id="certifications">
+    <h2 class="section-title"><span class="mono">02</span> Certifications</h2>
+    <ul class="plain-list">
+      {% for c in site.data.resume.certifications %}
+      <li><span>{{ c.name }}</span><span class="mono muted">{{ c.year }}</span></li>
+      {% endfor %}
+    </ul>
+  </section>
+  <section class="band">
+    <h2 class="section-title"><span class="mono">03</span> Education</h2>
+    <ul class="plain-list">
+      {% for e in site.data.resume.education %}
+      <li><span>{{ e.degree }}<br><small class="muted">{{ e.org }}</small></span><span class="mono muted">{{ e.year }}</span></li>
+      {% endfor %}
+    </ul>
+  </section>
+</div>
+
+<section class="cta">
+  <h2>Want the full story?</h2>
+  <p>I'm happy to share my CV. Just ask.</p>
+  <a class="btn" href="{{ '/contact/' | relative_url }}">Contact me</a>
+</section>

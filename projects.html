@@ -1,0 +1,28 @@
+---
+layout: page
+title: Projects
+permalink: /projects/
+kicker: ~/projects
+lede: Networks I've designed, systems I've built, and things I've started, from campus Wi-Fi to carrier backbones.
+description: Projects and career highlights of Richard Guise.
+---
+<div class="project-list">
+  {% for p in site.data.projects %}
+  <article class="project">
+    <div class="project-meta">
+      <p class="mono card-when">{{ p.when }}</p>
+      <p class="card-org">{{ p.org }}</p>
+    </div>
+    <div class="project-body">
+      <h2>{% if p.link %}<a href="{{ p.link }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</h2>
+      <p>{{ p.summary }}</p>
+      {% if p.points %}
+      <ul>{% for pt in p.points %}<li>{{ pt }}</li>{% endfor %}</ul>
+      {% endif %}
+      {% if p.tags %}
+      <ul class="tags" aria-label="Technologies">{% for t in p.tags %}<li>{{ t }}</li>{% endfor %}</ul>
+      {% endif %}
+    </div>
+  </article>
+  {% endfor %}
+</div>

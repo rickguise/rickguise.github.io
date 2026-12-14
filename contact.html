@@ -1,0 +1,68 @@
+---
+layout: page
+title: Contact
+permalink: /contact/
+kicker: ~/contact
+lede: Questions, ideas, a network that won't behave, or just a hello. I'd like to hear from you.
+description: Get in touch with Richard Guise.
+---
+<div class="contact-grid">
+  <form id="contact-form" class="contact-form" novalidate
+        data-email="{{ site.contact_email }}"
+        data-linkedin="{{ site.linkedin }}">
+    <div class="field">
+      <label for="cf-name">Your name</label>
+      <input id="cf-name" name="name" type="text" autocomplete="name" required>
+    </div>
+    <div class="field">
+      <label for="cf-topic">What's it about?</label>
+      <select id="cf-topic" name="topic">
+        <option>Just saying hello</option>
+        <option>A work opportunity</option>
+        <option>A question about a blog post</option>
+        <option>Networking help or advice</option>
+        <option>Something else</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="cf-message">Message</label>
+      <textarea id="cf-message" name="message" rows="7" required></textarea>
+    </div>
+    <p class="form-error" id="cf-error" role="alert" hidden></p>
+    <button class="btn" type="submit" id="cf-submit">
+      {% if site.contact_email != "" %}Open in my email app{% else %}Copy message &amp; open LinkedIn{% endif %}
+    </button>
+    <p class="form-hint">
+      {% if site.contact_email != "" %}
+      This opens your own email app with the message ready to send. Nothing is sent from this site.
+      {% else %}
+      Your message is copied to your clipboard and my LinkedIn profile opens in a new tab.
+      Press <kbd>Message</kbd> there and paste. Nothing is sent or stored by this site.
+      {% endif %}
+    </p>
+
+    <div class="form-done" id="cf-done" hidden>
+      <h2>Almost there</h2>
+      <p id="cf-done-text">Your message is on your clipboard. Paste it into a LinkedIn message to me.</p>
+      <label for="cf-output" class="visually-hidden">Your message</label>
+      <textarea id="cf-output" rows="7" readonly></textarea>
+      <div class="actions">
+        <button class="btn btn-ghost" type="button" id="cf-copy">Copy again</button>
+        <a class="btn" id="cf-open" href="https://www.linkedin.com/in/{{ site.linkedin }}/" target="_blank" rel="noopener">Open LinkedIn</a>
+      </div>
+    </div>
+  </form>
+
+  <aside class="contact-aside">
+    <h2>Other ways to reach me</h2>
+    <ul class="plain-list">
+      {% if site.linkedin != "" %}<li><span>LinkedIn</span><a href="https://www.linkedin.com/in/{{ site.linkedin }}/" rel="me noopener">in/{{ site.linkedin }}</a></li>{% endif %}
+      {% if site.twitter != "" %}<li><span>X / Twitter</span><a href="https://x.com/{{ site.twitter }}" rel="me noopener">@{{ site.twitter }}</a></li>{% endif %}
+      {% if site.github != "" %}<li><span>GitHub</span><a href="https://github.com/{{ site.github }}" rel="me noopener">{{ site.github }}</a></li>{% endif %}
+    </ul>
+    <p class="muted">Based in {{ site.location }} (Lisbon time). I usually reply within a few days.</p>
+    <noscript><p>This form needs JavaScript. You can message me directly on <a href="https://www.linkedin.com/in/{{ site.linkedin }}/">LinkedIn</a>.</p></noscript>
+  </aside>
+</div>
+
+<script src="{{ '/assets/js/contact.js' | relative_url }}" defer></script>

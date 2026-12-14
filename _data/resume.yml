@@ -1,0 +1,68 @@
+# Used on the About page.
+
+experience:
+  - role: Senior Network Engineer, Professional Services
+    org: Jolera, Portugal
+    when: 2024 – now
+  - role: Network Operations Engineer (contractor, IPNT team)
+    org: ITCenter / Altice USA
+    when: 2022 – 2024
+  - role: Cisco Academy Instructor
+    org: University of Beira Interior
+    when: 2015 – now
+  - role: IT Endpoint & User Support Coordinator
+    org: University of Beira Interior
+    when: 2020 – 2022
+  - role: Network & Communications Administrator
+    org: University of Beira Interior
+    when: 2014 – 2020
+  - role: Web Developer & Project Manager
+    org: University of Beira Interior
+    when: 2005 – 2013
+  - role: Freelance Web Developer
+    org: Self-employed
+    when: 2006 – 2013
+  - role: Co-founder & Managing Partner
+    org: Investida, Serviços de Informática
+    when: 2003 – 2005
+
+education:
+  - degree: M.Sc. Computer Science and Engineering
+    org: University of Beira Interior
+    year: 2019
+  - degree: Postgraduate degree, Computer Science and Engineering
+    org: University of Beira Interior
+    year: 2005
+  - degree: B.Sc. Mathematics and Computer Science
+    org: University of Beira Interior
+    year: 1999
+
+certifications:
+  - name: Fortinet Certified Associate, Cybersecurity
+    year: 2025
+  - name: Barracuda CloudGen Firewall Foundation
+    year: 2025
+  - name: CCNP Enterprise
+    year: 2023
+  - name: CCNA Collaboration
+    year: 2019
+  - name: CCNP Routing and Switching
+    year: 2017
+  - name: CCNA Security
+    year: 2016
+  - name: Cisco Instructor Fast Track
+    year: 2015
+  - name: CCNA Routing and Switching
+    year: 2015
+  - name: Certified ScrumMaster
+    year: 2012
+
+specialties:
+  - Enterprise LAN / WAN
+  - Routing & switching
+  - Network security & firewalls
+  - Wireless design
+  - NAC with Cisco ISE
+  - Cloud-managed networks (Meraki)
+  - Monitoring & operations
+  - Teaching networking

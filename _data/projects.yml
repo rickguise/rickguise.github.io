@@ -1,0 +1,99 @@
+# Projects shown on /projects/ (and the ones marked featured: true on the home page).
+# Add, remove or reorder entries freely. Fields:
+#   title, when, org, summary, points (list), tags (list), featured (true/false), link (optional URL)
+
+- title: Enterprise network & security deployments
+  when: 2024 – now
+  org: Jolera · Professional Services
+  featured: true
+  summary: >-
+    Designing and rolling out network and security solutions for clients in
+    North America and Europe, from first sketch to hand-over.
+  points:
+    - Architecture, implementation and advanced support for enterprise networks
+    - Fitting new deployments into existing infrastructure without breaking business continuity
+    - Fast incident resolution for demanding customers
+  tags: [Cisco Meraki, Cisco ISE, Cisco WLAN, Fortinet, Barracuda NGFW, Aruba InstantOn]
+
+- title: Carrier-scale network operations
+  when: 2022 – 2024
+  org: ITCenter · Altice USA (IPNT team)
+  featured: true
+  summary: >-
+    Keeping a large US operator's LAN, WAN and data-center networks running,
+    under tight SLAs and strict change management.
+  points:
+    - Troubleshooting and resolving complex incidents against SLA targets
+    - Migrating and deploying Cisco routing and switching hardware
+    - Daily work across ServiceNow, Splunk, SevOne, Zabbix and IPAM
+  tags: [BGP, OSPF, EIGRP, MPLS, DMVPN, Cisco IOS/XE/XR/NX]
+
+- title: University campus network & wireless
+  when: 2014 – 2020
+  org: University of Beira Interior
+  featured: true
+  summary: >-
+    Engineering and running the core network for a multi-campus university:
+    routing, switching, Wi-Fi, firewalls and voice.
+  points:
+    - Multi-vendor routing and switching (Cisco, Enterasys, HP, Alcatel)
+    - Wireless design and monitoring across several campuses
+    - Check Point perimeter security and Cisco CUCM VoIP
+  tags: [Campus LAN, WLAN, Check Point, CUCM, SNMP, NetFlow]
+
+- title: Endpoint management modernisation
+  when: 2020 – 2022
+  org: University of Beira Interior
+  summary: >-
+    Coordinating IT endpoints and the helpdesk for the whole university, and
+    automating how the workstation fleet is patched and kept compliant.
+  points:
+    - Microsoft Endpoint Manager for patching, compliance and lifecycle
+    - Streamlined incident, problem and change workflows
+    - Ran and tuned the VDI environment
+  tags: [Microsoft Endpoint Manager, VDI, ITIL]
+
+- title: Academic Information System
+  when: 2005 – 2013
+  org: University of Beira Interior
+  summary: >-
+    Led development of the university's core academic system as developer and
+    project manager, using agile practices.
+  points:
+    - Web and desktop applications in the Visual Studio ecosystem
+    - Database design with T-SQL triggers, stored procedures and functions
+    - Requirements, analysis and delivery with an agile team
+  tags: [.NET, MS SQL Server, T-SQL, Scrum]
+
+- title: Teaching at the Cisco Networking Academy
+  when: 2015 – now
+  org: University of Beira Interior
+  summary: >-
+    Teaching the official curriculum and hands-on labs that help students earn
+    their first networking certifications.
+  points:
+    - CCNA, CCNA Security and Linux courses
+    - Lab-first teaching, real equipment
+  tags: [CCNA, Security, Linux, Teaching]
+
+- title: Investida, an IT start-up
+  when: 2003 – 2005
+  org: Co-founder & managing partner
+  summary: >-
+    Co-founded an IT services company running internet access and a LAN gaming
+    centre: network design, procurement, software and marketing.
+  points:
+    - Designed the network and kept the platforms running
+    - Handled vendors, procurement and marketing
+  tags: [Entrepreneurship, Networking]
+
+- title: This website
+  when: 2026
+  org: Side project
+  summary: >-
+    A hand-built personal site: plain HTML and CSS, Markdown blog posts,
+    built and hosted for free on GitHub Pages.
+  points:
+    - No JavaScript frameworks, no trackers, no cookies
+    - Contact form that needs no backend service
+  tags: [Jekyll, HTML, CSS, GitHub Pages]

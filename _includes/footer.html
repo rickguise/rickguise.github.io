@@ -1,0 +1,12 @@
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p class="mono footer-tag">{{ site.tagline }}</p>
+    <ul class="social" aria-label="Elsewhere">
+      {% if site.linkedin != "" %}<li><a href="https://www.linkedin.com/in/{{ site.linkedin }}/" rel="me noopener">LinkedIn</a></li>{% endif %}
+      {% if site.github != "" %}<li><a href="https://github.com/{{ site.github }}" rel="me noopener">GitHub</a></li>{% endif %}
+      {% if site.twitter != "" %}<li><a href="https://x.com/{{ site.twitter }}" rel="me noopener">X / Twitter</a></li>{% endif %}
+      <li><a href="{{ '/feed.xml' | relative_url }}">RSS</a></li>
+    </ul>
+    <p class="footer-meta">© {{ site.time | date: '%Y' }} {{ site.author }} · {{ site.location }}</p>
+  </div>
+</footer>

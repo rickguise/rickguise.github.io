@@ -1,0 +1,18 @@
+---
+layout: default
+title: Page not found
+permalink: /404.html
+sitemap: false
+---
+<section class="wrap notfound">
+  <p class="kicker mono"><span class="prompt">$</span> traceroute this-page</p>
+  <pre class="mono trace" aria-hidden="true"> 1  home.richardguise.me   0.4 ms
+ 2  * * *
+ 3  * * *   Request timed out.</pre>
+  <h1>404: destination unreachable</h1>
+  <p class="lede">The page you're looking for doesn't exist, or it moved. Let's get you back on a known route.</p>
+  <div class="actions">
+    <a class="btn" href="{{ '/' | relative_url }}">Go home</a>
+    <a class="btn btn-ghost" href="{{ '/blog/' | relative_url }}">Browse the blog</a>
+  </div>
+</section>
